@@ -2,8 +2,8 @@
 
 > 一个现代化的BepInEx插件，用于解除《人格解体》游戏中角色卡的重复使用限制
 
-[![GitHub release](https://img.shields.io/github/release/yourusername/DepersonalizationUnlock.svg)](https://github.com/yourusername/DepersonalizationUnlock/releases)
-[![GitHub license](https://img.shields.io/github/license/yourusername/DepersonalizationUnlock.svg)](https://github.com/yourusername/DepersonalizationUnlock/blob/main/LICENSE)
+[![GitHub release](https://img.shields.io/github/release/hcxmmx/DepersonalizationUnlock.svg)](https://github.com/hcxmmx/DepersonalizationUnlock/releases)
+[![GitHub license](https://img.shields.io/github/license/hcxmmx/DepersonalizationUnlock.svg)](https://github.com/hcxmmx/DepersonalizationUnlock/blob/main/LICENSE)
 [![Steam Workshop](https://img.shields.io/badge/Steam-Workshop-blue)](https://steamcommunity.com/sharedfiles/filedetails/?id=YOUR_WORKSHOP_ID)
 
 ## 🎯 功能特性
@@ -30,7 +30,7 @@
 
 ### 方法2: 手动安装
 1. 确保已安装BepInEx框架
-2. 下载 [最新版本](https://github.com/yourusername/DepersonalizationUnlock/releases)
+2. 下载 [最新版本](https://github.com/hcxmmx/DepersonalizationUnlock/releases)
 3. 将 `DepersonalizationUnlock.dll` 复制到 `BepInEx/plugins/` 目录
 4. 启动游戏
 
@@ -59,7 +59,7 @@
 ### 构建环境
 ```bash
 # 克隆仓库
-git clone https://github.com/yourusername/DepersonalizationUnlock.git
+git clone https://github.com/hcxmmx/DepersonalizationUnlock.git
 cd DepersonalizationUnlock
 
 # 构建插件
