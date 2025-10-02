@@ -1,0 +1,39 @@
+# Git ignore file for DepersonalizationUnlock project
+
+# Build results
+bin/
+obj/
+build/
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# Game files (too large)
+lib/Assembly-CSharp.dll
+**/Assembly-CSharp.dll
+
+# Temporary analysis files
+123/
+analyzer/
+*.tmp
+
+# Logs
+*.log
+LogOutput.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# NuGet
+packages/
+*.nupkg
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
